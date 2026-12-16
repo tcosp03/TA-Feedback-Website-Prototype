@@ -2,3 +2,6 @@
 
 .rating-item{grid-template-columns:1fr;gap:8px}.rating-labels{display:flex;justify-content:space-between;align-items:baseline;gap:18px}.rating-item label,.rating-item .endpoint{margin:0;font-size:14px;font-weight:700}.rating-item label{color:var(--muted)}.rating-item .endpoint{color:var(--teal);text-align:right}.rating-item input{grid-column:auto;width:100%}
 
+
+.rating-item{grid-template-columns:1fr;gap:8px}.rating-item>label{margin:0;font-size:14px;font-weight:700;color:var(--ink)}.slider-wrap{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:14px}.slider-wrap .endpoint{font-size:14px;font-weight:700;color:var(--muted);white-space:nowrap}.slider-wrap .endpoint:last-child{color:var(--teal);text-align:right}.slider-wrap input{width:100%;grid-column:auto}
+
