@@ -25,13 +25,7 @@ body { margin: 0; background: var(--page); color: var(--ink); font-family: syste
 .hero-meta { position: relative; z-index: 1; display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
 .hero-meta span { padding: 8px 12px; color: #e4edf4; border: 1px solid rgba(255,255,255,.28); border-radius: 999px; font-size: 12px; }
 .form-panel { padding: 0; }
-.stepper { display: flex; gap: 8px; margin: 0 0 28px; padding: 0; border-bottom: 0; }
-.step { flex: 1; min-height: 78px; padding: 15px; color: var(--muted); text-align: left; background: var(--paper); border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 2px 8px rgba(37,54,76,.04); cursor: pointer; }
-.step span { display: inline-grid; place-items: center; width: 30px; height: 30px; margin-right: 7px; color: var(--ink); background: #edf1f5; border-radius: 50%; font-size: 12px; }
-.step b { font-size: 13px; }
-.step small { display: block; margin: 7px 0 0 38px; font-size: 11px; }
-.step.active { color: var(--accent); border-color: #cdd9e4; }
-.step.active span { color: #fff; background: var(--accent); }
+.form-step + .form-step { margin-top: 22px; }
 .form-step, .success-state { max-width: none; padding: 30px; background: var(--paper); border: 1px solid var(--line); border-radius: 16px; box-shadow: 0 5px 18px rgba(37,54,76,.043); }
 .section-label { color: var(--accent); }
 .form-step h2, .success-state h2 { margin: 0 0 12px; font-size: clamp(28px, 4vw, 38px); line-height: 1.1; }
@@ -81,11 +75,6 @@ article { margin-top: 14px; padding: 14px; color: #52657a; background: var(--acc
 @media (max-width: 700px) {
   .shell, .dashboard { width: min(100% - 20px, 900px); margin-top: 10px; }
   .intro-panel { padding: 32px 24px; border-radius: 16px; }
-  .stepper { gap: 5px; }
-  .step { min-height: 70px; padding: 10px 8px; }
-  .step b { font-size: 12px; }
-  .step small { margin-left: 0; }
-  .step span { margin-right: 3px; }
   .form-step, .success-state, .dash-card { padding: 22px 18px; }
   .slider-wrap { grid-template-columns: 1fr; gap: 6px; }
   .slider-wrap .endpoint:last-child { text-align: left; }

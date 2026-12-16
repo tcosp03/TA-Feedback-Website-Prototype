@@ -22,11 +22,6 @@
       </div>
     </section>
     <section class="form-panel" aria-label="TA feedback form">
-      <div class="stepper" role="tablist" aria-label="Feedback steps">
-        <button class="step active" data-step="1" role="tab" aria-selected="true"><span>1</span><b>TA</b><small>Select</small></button>
-        <button class="step" data-step="2" role="tab" aria-selected="false"><span>2</span><b>Ratings</b><small>Sliders</small></button>
-        <button class="step" data-step="3" role="tab" aria-selected="false"><span>3</span><b>Reflection</b><small>Written feedback</small></button>
-      </div>
       <form id="feedback-form">
         <section class="form-step active" data-panel="1" role="tabpanel">
           <p class="section-label">01 · SELECT A TA</p><h2>Who are you giving feedback about?</h2>
@@ -34,7 +29,6 @@
           <label for="ta">Teaching assistant</label>
           <select id="ta" name="ta" required><option value="">Select a TA</option><option>Alex Johnson</option><option>Jordan Lee</option><option>Morgan Smith</option></select>
           <div class="notice"><strong>Keep feedback constructive.</strong><br>Specific examples help TAs understand what to continue and what to improve.</div>
-          <button class="primary next" type="button" data-next="2">Continue to ratings <span>→</span></button>
         </section>
         <section class="form-step" data-panel="2" role="tabpanel" hidden>
           <p class="section-label">02 · RATE YOUR EXPERIENCE</p><h2>How did your TA support your learning?</h2>
@@ -48,14 +42,13 @@
             <div class="rating-item"><label for="communication">Communication</label><div class="slider-wrap"><span class="endpoint negative">Unclear</span><input id="communication" name="communication" type="range" min="1" max="5" value="3" aria-label="Communication: unclear to very clear" /><span class="endpoint">Very clear</span></div></div>
             <div class="rating-item"><label for="satisfaction">Overall satisfaction</label><div class="slider-wrap"><span class="endpoint negative">Not so great</span><input id="satisfaction" name="satisfaction" type="range" min="1" max="5" value="3" aria-label="Overall satisfaction: not so great to fantastic" /><span class="endpoint">Fantastic!</span></div></div>
           </div>
-          <div class="button-row"><button class="secondary back" type="button" data-back="1">← Back</button><button class="primary next" type="button" data-next="3">Continue to reflection <span>→</span></button></div>
         </section>
         <section class="form-step" data-panel="3" role="tabpanel" hidden>
           <p class="section-label">03 · REFLECTION</p><h2>Tell us what stood out.</h2><p class="help-text">Written feedback helps us understand the story behind your ratings.</p>
           <label for="loved">What is one thing you loved about this TA?</label><textarea id="loved" name="loved" rows="4" maxlength="1000" placeholder="Share a specific strength, moment, or habit..."></textarea>
           <label for="change">What is one change the TA could make to better support students?</label><textarea id="change" name="change" rows="4" maxlength="1000" placeholder="Share one specific, constructive suggestion..."></textarea>
           <label class="checkline"><input id="confirm" type="checkbox" required> <span>I have reviewed my responses and understand that this feedback will be shared with the course instructor and the TA.</span></label>
-          <div class="button-row"><button class="secondary back" type="button" data-back="2">← Back</button><button class="primary" type="submit">Submit anonymous feedback <span>→</span></button></div>
+          <div class="button-row"><button class="primary" type="submit">Submit anonymous feedback <span>→</span></button></div>
         </section>
       </form>
       <section id="success" class="success-state" hidden><div class="success-icon">✓</div><p class="section-label">FEEDBACK RECEIVED</p><h2>Thank you for helping TAs improve.</h2><p>Your anonymous feedback has been recorded for review.</p></section>
