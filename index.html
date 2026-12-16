@@ -28,6 +28,10 @@
           <p class="help-text">Your responses are anonymous. Please select the teaching assistant whose work you are reflecting on.</p>
           <label for="ta">Teaching assistant</label>
           <select id="ta" name="ta" required><option value="">Select a TA</option><option>Alex Johnson</option><option>Jordan Lee</option><option>Morgan Smith</option></select>
+          <div class="field-grid">
+            <div><label for="semester">Semester</label><select id="semester" name="semester" required><option value="">Select a semester</option><option>Fall</option><option>Winter</option><option>Spring</option></select></div>
+            <div><label for="class">Class</label><select id="class" name="class" required><option value="">Select a class</option><option>ECON150</option><option>EDCOR310</option><option>EDCOR200</option></select></div>
+          </div>
           <div class="notice"><strong>Keep feedback constructive.</strong><br>Specific examples help TAs understand what to continue and what to improve.</div>
         </section>
         <section class="form-step" data-panel="2" role="tabpanel" hidden>
@@ -45,7 +49,7 @@
         <section class="form-step" data-panel="3" role="tabpanel" hidden>
           <p class="section-label">03 · REFLECTION</p><h2>Tell us what stood out.</h2><p class="help-text">Written feedback helps us understand the story behind your ratings.</p>
           <label for="loved">What is one thing you loved about this TA?</label><textarea id="loved" name="loved" rows="4" maxlength="1000" placeholder="Share a specific strength, moment, or habit..."></textarea>
-          <label for="change">What is one change the TA could make to better support students?</label><textarea id="change" name="change" rows="4" maxlength="1000" placeholder="Share one specific, constructive suggestion..."></textarea>
+          <label for="change">What is one piece of feedback that you would give this TA?</label><textarea id="change" name="change" rows="4" maxlength="1000" placeholder="Share one specific, constructive suggestion..."></textarea>
           <label class="checkline"><input id="confirm" type="checkbox" required> <span>I have reviewed my responses and understand that this feedback will be shared with the course instructor and the TA.</span></label>
           <div class="button-row"><button class="primary" type="submit">Submit anonymous feedback <span>→</span></button></div>
         </section>
