@@ -1,4 +1,4 @@
-const names = ['Alex Johnson', 'Jordan Lee', 'Morgan Smith'];
+const names = ['Tayleigh Woolley', 'Mackenzie Fasteson', 'Sage Mumford', 'Millie Reid', 'Ben Roche'];
 const metrics = [
   ['knowledge', 'Knowledge of the material'],
   ['gradingTimeline', 'Grading timeline'],
@@ -7,7 +7,10 @@ const metrics = [
   ['satisfaction', 'Overall satisfaction']
 ];
 
-const all = JSON.parse(localStorage.getItem('ta-feedback-responses') || '[]');
+const legacyNames = ['Alex Johnson', 'Jordan Lee', 'Morgan Smith'];
+const storedResponses = JSON.parse(localStorage.getItem('ta-feedback-responses') || '[]');
+const all = storedResponses.filter(response => !legacyNames.includes(response.ta));
+if (all.length !== storedResponses.length) localStorage.setItem('ta-feedback-responses', JSON.stringify(all));
 const root = document.querySelector('#dashboard-content');
 const filter = document.querySelector('#human-filter');
 
