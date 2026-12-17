@@ -2,8 +2,8 @@ const names = ['Alex Johnson', 'Jordan Lee', 'Morgan Smith'];
 const metrics = [
   ['knowledge', 'Knowledge of the material'],
   ['gradingTimeline', 'Grading timeline'],
-  ['communicationQuality', 'Communication Quality'],
-  ['communicationSpeed', 'Communication speed'],
+  ['communicationQuality', 'Communication quality'],
+  ['communicationSpeed', 'Communication timeline'],
   ['satisfaction', 'Overall satisfaction']
 ];
 
